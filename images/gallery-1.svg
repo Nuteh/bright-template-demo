@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Dental clinic placeholder artwork">
+<defs>
+  <linearGradient id="bgg1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edf7fd"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <radialGradient id="glg1" cx="0.5" cy="0.42" r="0.7">
+    <stop offset="0" stop-color="#0369a1" stop-opacity="0.10"/><stop offset="1" stop-color="#0369a1" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="640" height="640" fill="url(#bgg1)"/>
+<rect width="640" height="640" fill="url(#glg1)"/>
+<circle cx="320" cy="300" r="160" fill="none" stroke="#0369a1" stroke-opacity="0.16" stroke-width="1.5"/>
+<circle cx="320" cy="300" r="200" fill="none" stroke="#0369a1" stroke-opacity="0.07"/>
+<rect x="220" y="300" width="200" height="80" rx="10" fill="none" stroke="#0369a1" stroke-width="5"/>
+<path d="M200 300h240" stroke="#0369a1" stroke-width="5" stroke-linecap="round"/>
+<path d="M-60,0 Q0,46 60,0" transform="translate(320 240) scale(0.55)" fill="none" stroke="#38bdf8" stroke-width="9.09090909090909" stroke-linecap="round"/>
+<path d="M388,209 L390.52,215.48 L397,218 L390.52,220.52 L388,227 L385.48,220.52 L379,218 L385.48,215.48 Z" fill="#38bdf8" fill-opacity="0.8"/>
+<text x="320" y="574" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="20" letter-spacing="7" fill="#0369a1" fill-opacity="0.55">RECEPTION</text>
+<rect x="18" y="18" width="604" height="604" rx="16" fill="none" stroke="#0369a1" stroke-opacity="0.22"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-label="Dental clinic placeholder artwork">
+<defs>
+  <linearGradient id="bgh" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edf7fd"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <radialGradient id="glh" cx="0.5" cy="0.42" r="0.7">
+    <stop offset="0" stop-color="#0369a1" stop-opacity="0.10"/><stop offset="1" stop-color="#0369a1" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="960" height="720" fill="url(#bgh)"/>
+<rect width="960" height="720" fill="url(#glh)"/>
+<circle cx="480" cy="320" r="220" fill="none" stroke="#0369a1" stroke-opacity="0.16" stroke-width="1.5"/>
+<circle cx="480" cy="320" r="260" fill="none" stroke="#0369a1" stroke-opacity="0.07"/>
+<path d="M0,-56 C-22,-56 -36,-44 -36,-24 C-36,-8 -28,4 -24,24 C-21,40 -16,52 -10,52 C-4,52 -6,24 0,24 C6,24 4,52 10,52 C16,52 21,40 24,24 C28,4 36,-8 36,-24 C36,-44 22,-56 0,-56 Z" transform="translate(480 300) scale(1.7)" fill="none" stroke="#0369a1" stroke-width="4.11764705882353" stroke-linejoin="round" stroke-opacity="0.85"/>
+<path d="M-60,0 Q0,46 60,0" transform="translate(480 452) scale(1.5)" fill="none" stroke="#38bdf8" stroke-width="4.666666666666667" stroke-linecap="round"/>
+<path d="M600,194 L604.48,205.52 L616,210 L604.48,214.48 L600,226 L595.52,214.48 L584,210 L595.52,205.52 Z" fill="#38bdf8" fill-opacity="0.8"/>
+<path d="M360,179 L363.08,186.92 L371,190 L363.08,193.08 L360,201 L356.92,193.08 L349,190 L356.92,186.92 Z" fill="#38bdf8" fill-opacity="0.8"/>
+<path d="M636,321 L638.52,327.48 L645,330 L638.52,332.52 L636,339 L633.48,332.52 L627,330 L633.48,327.48 Z" fill="#38bdf8" fill-opacity="0.8"/>
+<text x="480" y="640" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="26" letter-spacing="7" fill="#0369a1" fill-opacity="0.55">BRIGHT DENTAL STUDIO</text>
+<rect x="18" y="18" width="924" height="684" rx="16" fill="none" stroke="#0369a1" stroke-opacity="0.22"/>
+</svg>

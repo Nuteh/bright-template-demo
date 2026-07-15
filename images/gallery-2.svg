@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Dental clinic placeholder artwork">
+<defs>
+  <linearGradient id="bgg2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edf7fd"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <radialGradient id="glg2" cx="0.5" cy="0.42" r="0.7">
+    <stop offset="0" stop-color="#0369a1" stop-opacity="0.10"/><stop offset="1" stop-color="#0369a1" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="640" height="640" fill="url(#bgg2)"/>
+<rect width="640" height="640" fill="url(#glg2)"/>
+<circle cx="320" cy="300" r="160" fill="none" stroke="#0369a1" stroke-opacity="0.16" stroke-width="1.5"/>
+<circle cx="320" cy="300" r="200" fill="none" stroke="#0369a1" stroke-opacity="0.07"/>
+<rect x="216" y="290" width="70" height="60" rx="8" fill="none" stroke="#0369a1" stroke-width="5"/><path d="M216 290v-34a8 8 0 0 1 8-8h54a8 8 0 0 1 8 8v34" fill="none" stroke="#0369a1" stroke-width="5"/>
+<rect x="354" y="290" width="70" height="60" rx="8" fill="none" stroke="#0369a1" stroke-width="5"/><path d="M354 290v-34a8 8 0 0 1 8-8h54a8 8 0 0 1 8 8v34" fill="none" stroke="#0369a1" stroke-width="5"/>
+<path d="M320 270v-46 M320 236c-14-2-22-10-24-24 14 2 22 10 24 24zm0 0c14-2 22-10 24-24-14 2-22 10-24 24z" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+<text x="320" y="574" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="20" letter-spacing="7" fill="#0369a1" fill-opacity="0.55">WAITING AREA</text>
+<rect x="18" y="18" width="604" height="604" rx="16" fill="none" stroke="#0369a1" stroke-opacity="0.22"/>
+</svg>

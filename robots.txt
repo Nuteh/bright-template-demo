@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nuteh.github.io/bright-template-demo/sitemap-index.xml
